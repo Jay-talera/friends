@@ -1,0 +1,11 @@
+<div id="<%= dom_id friend %>" style="padding: 16px; border: 1px solid #eee; border-radius: 8px; max-width: 400px; margin: 16px auto; background: #fafafa;">
+  <div style="display: flex; flex-direction: column; gap: 12px;">
+    <% fields = { "First name:" => friend.first_name, "Last name:" => friend.last_name, "Email:" => friend.email, "Phone:" => friend.phone, "Twitter:" => friend.twitter } %>
+    <% fields.each do |label, value| %>
+      <div style="display: flex; align-items: center;">
+        <strong style="display: inline-block; width: 110px; margin-right: 16px;"><%= label %></strong>
+        <span><%= value %></span>
+      </div>
+    <% end %>
+  </div>
+</div>
