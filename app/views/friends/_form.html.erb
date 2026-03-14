@@ -11,32 +11,34 @@
     </div>
   <% end %>
 
-  <div class="form-group">
-    <%= form.label :first_name, style: "display: block" %>
+  <div class="field form-group" style="margin-top: 16px">
     <%= form.text_field :first_name, class: "form-control", placeholder: "First Name" %>
   </div>
 
-  <div class="form-group">
-    <%= form.label :last_name, style: "display: block" %>
+  <div class="field form-group" style="margin-top: 16px">
     <%= form.text_field :last_name, class: "form-control", placeholder: "Last Name" %>
   </div>
 
-  <div class="form-group">
-    <%= form.label :email, style: "display: block" %>
+  <div class="field form-group" style="margin-top: 16px">
+    <% form.label :email, style: "display: block" %>
     <%= form.text_field :email, class: "form-control", placeholder: "Email" %>
   </div>
 
-  <div class="form-group">
-    <%= form.label :phone, style: "display: block" %>
-    <%= form.text_field :phone, class: "form-control", placeholder: "Phone" %>
+  <div class="field form-group" style="margin-top: 16px">
+    <% form.label :phone, style: "display: block" %>
+    <%= form.text_field :phone, class: "form-control", placeholder: "Phone Number" %>
   </div>
 
-  <div class="form-group">
-    <%= form.label :twitter, style: "display: block" %>
+  <div class="field form-group" style="margin-top: 16px">
+    <% form.label :twitter, style: "display: block" %>
     <%= form.text_field :twitter, class: "form-control", placeholder: "Twitter" %>
   </div>
 
-  <div class="actions" style="margin-top: 16px">
-    <%= form.submit class: "btn btn-primary", style: "width: 12%"%>
+   <div class="field form-group" style="margin-top: 16px">
+    <% form.label :user_id, style: "display: block" %>
+    <%= form.number_field :user_id, id: :friend_user_id, class: "form-control", value: current_user.id, type: "hidden" %>
+  </div>
+  <div class="actions" style="margin: 10px 0">
+    <%= form.submit class: "btn btn-primary" %>
   </div>
 <% end %>
